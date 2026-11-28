@@ -1,0 +1,30 @@
+[build-system]
+requires = [
+    "scikit-build-core>=0.10",
+    "pybind11>=2.11",
+    "numpy>=1.21",
+]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "projectm-python"
+version = "4.2.0"
+description = "Python (pybind11) bindings for libprojectM, the open-source Milkdrop-reimplementation music visualizer."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "LGPL-2.1-only"
+dependencies = [
+    "numpy",
+]
+
+[project.urls]
+Homepage = "https://github.com/xxjsynjd/ProjectM"
+Repository = "https://github.com/xxjsynjd/ProjectM"
+
+[tool.scikit-build-core]
+# The extension CMakeLists sits next to this pyproject.toml; the upstream
+# libprojectM source tree is one directory up and pulled in by that CMakeLists.
+cmake.source-dir = "."
+
+[tool.scikit-build-core.wheel]
+packages = ["projectm"]
