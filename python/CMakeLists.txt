@@ -52,9 +52,10 @@ install(TARGETS projectm_core
     LIBRARY DESTINATION projectm
 )
 
-# Ship the pure-Python package re-export module alongside the extension.
-install(FILES projectm/__init__.py
+# Ship the pure-Python modules alongside the extension.
+install(DIRECTORY projectm/
     DESTINATION projectm
+    FILES_MATCHING PATTERN "*.py"
 )
 
 # Bundle the upstream LGPL license with the wheel.

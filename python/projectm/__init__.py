@@ -32,9 +32,12 @@ from ._core import (  # noqa: F401
     version_components,
     set_log_level,
 )
+from .offscreen import OffscreenContext, Renderer  # noqa: F401
 
 __all__ = [
     "ProjectM",
+    "OffscreenContext",
+    "Renderer",
     "MONO",
     "STEREO",
     "LOG_NOTSET",
